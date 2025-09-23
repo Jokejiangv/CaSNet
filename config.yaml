@@ -7,7 +7,7 @@ log_dir: ./try_k_1_cwq_RealMAN
 resume: null  # if want to resume, specify ckpt path
 
 # inference config
-ckpt_path: /disk2/cqjiang/CWQnet/LABNet2/try_k_14_cwq_RealMAN/ckpts/version_0/epoch=92-step=488528-pesq=2.48.ckpt
+ckpt_path: null
 
 
 
